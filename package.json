@@ -1,0 +1,14 @@
+{
+  "name": "iso-blog",
+  "version": "1.0.0",
+  "description": "ISO Blog WordPress theme: Tailwind CSS v3 build",
+  "private": true,
+  "license": "GPL-2.0-or-later",
+  "scripts": {
+    "build": "npx tailwindcss -i ./src/tailwind.css -o ./assets/css/theme.css --minify",
+    "watch": "npx tailwindcss -i ./src/tailwind.css -o ./assets/css/theme.css --watch"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.17"
+  }
+}

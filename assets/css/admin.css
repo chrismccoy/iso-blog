@@ -1,0 +1,73 @@
+/*
+ * ISO Blog admin styles: the "Card style" picker and the category icon preview.
+ * Plain CSS (not Tailwind) because it loads only in wp-admin. The picker uses
+ * core's own button styles; only the layout and the selected state live here,
+ * so it follows the admin colour scheme.
+ */
+
+.iso-blog-segmented {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+  margin: 4px 0 8px;
+}
+
+.iso-blog-segmented__option {
+  position: relative;
+  display: block;
+}
+
+.iso-blog-segmented__option input {
+  position: absolute;
+  opacity: 0;
+  width: 1px;
+  height: 1px;
+}
+
+.wp-core-ui .iso-blog-segmented__option .button {
+  display: block;
+  width: 100%;
+  text-align: center;
+  cursor: pointer;
+}
+
+/* Selected: core's primary button colours. */
+.wp-core-ui .iso-blog-segmented__option input:checked + .button {
+  border-color: #2271b1;
+  background: #2271b1;
+  color: #fff;
+  text-shadow: none;
+}
+
+.wp-core-ui .iso-blog-segmented__option input:checked + .button:hover {
+  border-color: #135e96;
+  background: #135e96;
+  color: #fff;
+}
+
+.wp-core-ui .iso-blog-segmented__option input:focus-visible + .button {
+  outline: 2px solid transparent;
+  box-shadow:
+    0 0 0 1px #fff,
+    0 0 0 3px #2271b1;
+}
+
+.iso-blog-icon-preview {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  margin-right: 8px;
+  vertical-align: middle;
+  border: 1px solid #8c8f94;
+  border-radius: 3px;
+  background: #fff;
+  color: #3c434a;
+}
+
+.iso-blog-icon-preview svg {
+  width: 16px;
+  height: 16px;
+  fill: currentColor;
+}

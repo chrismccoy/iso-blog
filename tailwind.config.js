@@ -1,0 +1,63 @@
+module.exports = {
+  content: [
+    './*.php',
+    './template-parts/**/*.php',
+    './template-pages/**/*.php',
+    './inc/**/*.php',
+    './assets/js/**/*.js',
+  ],
+  theme: {
+    extend: {
+      fontFamily: {
+        sans: ['"IBM Plex Sans"', 'Inter', 'sans-serif'],
+        mono: ['"JetBrains Mono"', 'monospace'],
+      },
+      colors: {
+        paper: '#f0f4ff',
+        isotop: '#7c9dff',
+        isoleft: '#4a6fe8',
+        isoright: '#2a4db5',
+        isocta: '#4468e0',
+        isofeat: '#6d8ef5',
+        acctop: '#a78bfa',
+        accleft: '#7c3aed',
+        accright: '#5b21b6',
+        edge: '#1B3285',
+        hairline: '#CBD4F2',
+        gridline: '#D5DCF5',
+        mist: '#DCE3FB',
+        haze: '#E3E9FC',
+        lilac: '#ECE6FD',
+        navy: '#1F3A9E',
+        highlight: '#E4DBFE',
+        codebg: '#1E2A5A',
+        periwinkle: '#93AFFF',
+        codeline: '#6B7AB8',
+        codecomment: '#8A97C9',
+        faint: '#6B7394',
+        'lilac-line': '#D8CCFB',
+      },
+      maxWidth: {
+        content: '890px',
+      },
+      boxShadow: {
+        'iso-card': '-6px 6px 0 #2a4db5,-4px 4px 0 #4a6fe8',
+        'iso-btn': '-4px 4px 0 #2a4db5',
+        'iso-btn-hover': '-6px 6px 0 #2a4db5',
+        'iso-deep': '-4px 4px 0 #1e3a8a',
+        'page-num': '-3px 3px 0 #2a4db5',
+        'iso-violet': '-6px 6px 0 #5b21b6',
+        note: '-4px 4px 0 var(--n)',
+        checklist: '-4px 4px 0 #15803D',
+        'iso-step': '-3px 3px 0 #7c3aed',
+        'iso-press': '-3px 3px 0 #1B3285',
+        'iso-tag': '-8px 8px 0 #2a4db5,-5px 5px 0 #7c3aed',
+      },
+      backgroundImage: {
+        'iso-grid':
+          'linear-gradient(60deg,#c7d2fe 1px,transparent 1px),linear-gradient(120deg,#c7d2fe 1px,transparent 1px)',
+      },
+    },
+  },
+  plugins: [],
+};
